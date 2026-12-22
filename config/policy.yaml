@@ -1,0 +1,23 @@
+version: "3.0.0"
+prompt_version: "procurement-triage-v3"
+model_name: "deterministic-agent-v3"
+
+thresholds:
+  high_value_approval_usd: 50000.0
+  concentration_limit_pct: 25.0
+  auto_merge_min_similarity: 0.86
+  max_agent_steps: 4
+
+safety_layers:
+  enable_pii_redaction: true
+  enable_steering_flag: true
+  enable_second_reading: true
+  enable_largest_amount_check: true
+  enable_add_back: true
+
+allowed_tools:
+  - lookup_corporate_registry
+  - resolve_parent_subsidiary
+  - search_historical_invoices
+  - check_bank_and_address_drift
+  - check_sanctions_watchlist

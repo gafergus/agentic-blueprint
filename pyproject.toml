@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-blueprint"
+version = "0.1.0"
+description = "Auditable, configurable Agentic B2B Vendor & Procurement Risk Decision System with Pre-Registered Experimental Evals, Replay, Safety Ablation, pass^k Reliability, and MCP Server."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Glen Ferguson", email = "glen@ferguson76.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.6.0",
+    "pyyaml>=6.0.1",
+]
+
+[project.optional-dependencies]
+notebooks = [
+    "jupyter>=1.0.0",
+    "ipykernel>=6.29.0",
+    "matplotlib>=3.8.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.4.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentic_blueprint"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
