@@ -10,11 +10,31 @@
 
 ---
 
-## Live Usage Demo
+## Live Usage Demos
 
-![Agentic Blueprint Live Usage Demo](assets/demo.gif)
+### 1. Interactive Web Interface (`make serve-web` → `http://127.0.0.1:8001`)
 
-> Full HD recording: [`assets/demo.mp4`](assets/demo.mp4)
+![Agentic Blueprint Web Interface Demo](assets/web_demo.gif)
+
+> Full HD Web UI recording: [`assets/web_demo.mp4`](assets/web_demo.mp4)
+
+### 2. CLI Evals, 84-Case Safety Ablation & MCP Server (`make eval-check && make demo-mcp`)
+
+![Agentic Blueprint CLI & MCP Demo](assets/demo.gif)
+
+> Full HD CLI/MCP recording: [`assets/demo.mp4`](assets/demo.mp4)
+
+---
+
+## Complete End-to-End Agent Engineering Guide
+
+See **[`docs/END_TO_END_AGENT_ENGINEERING_GUIDE.md`](docs/END_TO_END_AGENT_ENGINEERING_GUIDE.md)** for the full 7-phase playbook covering:
+1. Gathering the business problem & discovering real edge cases
+2. Defining the problem & pre-registering `targets.json`
+3. Drafting & refining the **5-Agent Orchestrator** (`src/agentic_blueprint/orchestrator.py`)
+4. Building progressively (`v0` → `v1` → `v2` → `v3`)
+5. Experimental evaluation (4 suites, McNemar, Replay, 84-case Ablation, `pass^k`)
+6. **Changing & operating the agent in production** (zero-model replay gates, shadow/canary rollout, rollback playbooks, converting human overrides into pinned tests)
 
 ---
 
