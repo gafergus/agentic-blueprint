@@ -6,6 +6,8 @@
 [![Interface: MCP Server](https://img.shields.io/badge/interface-MCP_JSON--RPC-purple.svg)](#mcp-server--system-integration)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+> **Standalone & General-Purpose Framework:** This repository is a **standalone, domain-agnostic** blueprint for auditable, policy-governed multi-agent decision systems (adaptable to claims triage, compliance review, underwriting, fraud operations, or support escalation by swapping `config/policy.yaml`, `config/targets.json`, and your domain tools). It has **zero dependency** on any other repository. The B2B Procurement dataset (`data_procurement.py`) is bundled **strictly as the reproducible reference test suite**.
+>
 > **Core Engineering Principle:** Use agents where ambiguity and dollar risk justify them—**never** trust a model alone with mandatory business controls. Combine declarative policy configuration, bounded tool-calling, defense-in-depth safety layers, an immutable SHA-256 hash-chained audit ledger, and a **pre-registered experimental eval harness** (Working Set, Pinned Regressions, 84-case Fooled-Model Ablation, Sealed Hold-Out with McNemar paired testing, Zero-Model Replay, and `pass^k` repeat trials).
 
 ---
